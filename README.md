@@ -1,8 +1,8 @@
 # Filling Rooms: Hotel Revenue Management Analysis
 
-**Tools:** SQL (Google BigQuery) · Power BI · DAX
-**Data:** 119,390 real hotel bookings (Resort Hotel and City Hotel, Portugal, Jul 2015 – Aug 2017)
-**Author:** Brandon Means · [LinkedIn](https://www.linkedin.com/in/brandonlmeans) · [Portfolio](https://github.com/brandonlmeans)
+- **Tools:** SQL (Google BigQuery) · Power BI · DAX
+- **Data:** 119,390 real hotel bookings (Resort Hotel and City Hotel, Portugal, Jul 2015 – Aug 2017)
+- **Author:** Brandon Means · [LinkedIn](https://www.linkedin.com/in/brandonlmeans) · [Portfolio](https://github.com/brandonlmeans)
 
 A revenue manager asks one question every day: *are we charging the right price, through the right channel, to the right guest, at the right time?* This project answers that question for two hotels using the metrics hotel revenue teams work with: **Occupancy, ADR, RevPAR, cancellation rate, channel cost and booking pace.**
 
